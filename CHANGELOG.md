@@ -12,6 +12,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+## [0.2.17] - 2026-12-02
+
 **Note: This crate is now deprecated in favor of [cargo-config2]'s `Config::cfg`, which uses the stable interface of rustc. [Migration example](https://github.com/taiki-e/assert-sys/commit/968971bb9ff4e6eaf550276fc657d8ce33eb2470)**
 
 - Add `Metadata::standard_library_support`.
@@ -247,7 +249,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 Initial release
 
-[Unreleased]: https://github.com/taiki-e/target-spec-json/compare/v0.2.16...HEAD
+[Unreleased]: https://github.com/taiki-e/target-spec-json/compare/v0.2.17...HEAD
+[0.2.17]: https://github.com/taiki-e/target-spec-json/compare/v0.2.16...v0.2.17
 [0.2.16]: https://github.com/taiki-e/target-spec-json/compare/v0.2.15...v0.2.16
 [0.2.15]: https://github.com/taiki-e/target-spec-json/compare/v0.2.14...v0.2.15
 [0.2.14]: https://github.com/taiki-e/target-spec-json/compare/v0.2.13...v0.2.14
