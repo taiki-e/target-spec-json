@@ -12,6 +12,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+- Add `Metadata::standard_library_support`.
+
 ## [0.2.16] - 2026-11-28
 
 - Add `TargetSpec::per_cpu_atomic_widths`.

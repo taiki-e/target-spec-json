@@ -381,6 +381,8 @@ pub struct Metadata {
     pub host_tools: Option<bool>,
     pub std: Option<bool>,
     pub tier: Option<u32>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub standard_library_support: Option<BTreeMap<String, Vec<String>>>,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
