@@ -10,7 +10,7 @@ keywords = ["serde", "serialization"]
 categories = ["parser-implementations"]
 exclude = ["/.*", "/tools"]
 description = """
-Structured access to rustc `--print target-spec-json` and `--print all-target-specs-json`.
+Structured access to rustc `--print target-spec-json` and `--print all-target-specs-json`. (deprecated)
 """
 
 [package.metadata.docs.rs]
@@ -21,6 +21,9 @@ targets = ["x86_64-unknown-linux-gnu"]
 allowed_external_types = [
     "serde_core::*",
 ]
+
+[badges]
+maintenance = { status = "deprecated" }
 
 [lib]
 doc-scrape-examples = false
