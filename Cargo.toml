@@ -33,7 +33,7 @@ serde_json = "1"
 
 [dev-dependencies]
 build-context = "0.1"
-taiki-e-test-helper = { version = "0.1", features = ["git"] }
+taiki-e-test-helper = { version = "0.2", features = ["git"] }
 
 [lints]
 workspace = true
