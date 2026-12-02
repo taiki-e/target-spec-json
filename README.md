@@ -5,8 +5,11 @@
 [![license](https://img.shields.io/badge/license-Apache--2.0_OR_MIT-blue?style=flat-square)](#license)
 [![msrv](https://img.shields.io/badge/msrv-1.71-blue?style=flat-square&logo=rust)](https://www.rust-lang.org)
 [![github actions](https://img.shields.io/github/actions/workflow/status/taiki-e/target-spec-json/ci.yml?branch=main&style=flat-square&logo=github)](https://github.com/taiki-e/target-spec-json/actions)
+![maintenance-status](https://img.shields.io/badge/maintenance-deprecated-red?style=flat-square)
 
 <!-- tidy:sync-markdown-to-rustdoc:start:src/lib.rs -->
+
+**Note: This crate is now deprecated in favor of [cargo-config2]'s `Config::cfg`, which uses the stable interface of rustc. [Migration example](https://github.com/taiki-e/assert-sys/commit/968971bb9ff4e6eaf550276fc657d8ce33eb2470)**
 
 Structured access to rustc `--print target-spec-json` and `--print all-target-specs-json`.
 

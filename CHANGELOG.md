@@ -12,6 +12,8 @@ Note: In this file, do not use the hard wrap in the middle of a sentence for com
 
 ## [Unreleased]
 
+**Note: This crate is now deprecated in favor of [cargo-config2]'s `Config::cfg`, which uses the stable interface of rustc. [Migration example](https://github.com/taiki-e/assert-sys/commit/968971bb9ff4e6eaf550276fc657d8ce33eb2470)**
+
 - Add `Metadata::standard_library_support`.
 
 ## [0.2.16] - 2026-11-28

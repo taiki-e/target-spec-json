@@ -5,6 +5,8 @@
      is synchronized from README.md. Any changes to that range are not preserved. -->
 <!-- tidy:sync-markdown-to-rustdoc:start -->
 
+**Note: This crate is now deprecated in favor of [cargo-config2]'s `Config::cfg`, which uses the stable interface of rustc. [Migration example](https://github.com/taiki-e/assert-sys/commit/968971bb9ff4e6eaf550276fc657d8ce33eb2470)**
+
 Structured access to rustc `--print target-spec-json` and `--print all-target-specs-json`.
 
 ## Usage
