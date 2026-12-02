@@ -33,6 +33,18 @@
     "metadata": {
       "description": "ARM64 Apple macOS (11.0+, Big Sur+)",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 1
     },
@@ -93,6 +105,18 @@
     "metadata": {
       "description": "ARM64 Apple iOS",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -152,6 +176,18 @@
     "metadata": {
       "description": "ARM64 Apple Mac Catalyst",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -211,6 +247,18 @@
     "metadata": {
       "description": "ARM64 Apple iOS Simulator",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -268,6 +316,18 @@
     "metadata": {
       "description": "ARM64 Apple tvOS",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -322,6 +382,18 @@
     "metadata": {
       "description": "ARM64 Apple tvOS Simulator",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -374,6 +446,18 @@
     "metadata": {
       "description": "ARM64 Apple visionOS",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -432,6 +516,18 @@
     "metadata": {
       "description": "ARM64 Apple visionOS simulator",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -487,6 +583,18 @@
     "metadata": {
       "description": "ARM64 Apple watchOS",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -542,6 +650,18 @@
     "metadata": {
       "description": "ARM64 Apple watchOS Simulator",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -577,6 +697,18 @@
     "metadata": {
       "description": "ARM64 SOLID with TOPPERS/ASP3",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -606,6 +738,18 @@
     "metadata": {
       "description": "ARM64 Android",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -648,6 +792,16 @@
     "metadata": {
       "description": "ARM64 Nintendo Switch, Horizon",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc"
+        ],
+        "supported": [
+          "core",
+          "alloc"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -684,6 +838,18 @@
     "metadata": {
       "description": "64-bit Linux (kernel 3.2+, glibc 2.17+) for yocto",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -775,6 +941,18 @@
     "metadata": {
       "description": "ARM64 MinGW (Windows 10+), LLVM ABI",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -858,6 +1036,18 @@
     "metadata": {
       "description": "ARM64 Windows MSVC",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 1
     },
@@ -901,6 +1091,18 @@
     "metadata": {
       "description": "ARM64 FreeBSD",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -939,6 +1141,18 @@
     "metadata": {
       "description": "ARM64 Fuchsia",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -1028,6 +1242,18 @@
     "metadata": {
       "description": "ARM64 HelenOS",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -1053,6 +1279,18 @@
     "metadata": {
       "description": "ARM64 Hermit",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -1082,6 +1320,14 @@
     "metadata": {
       "description": "ARM64 Hyperlight guest",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -1124,6 +1370,18 @@
     "metadata": {
       "description": "ARM64 illumos",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -1172,6 +1430,18 @@
     "metadata": {
       "description": "Arm64 L4Re",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -1276,6 +1546,18 @@
     "metadata": {
       "description": "ARM64 Linux (kernel 4.1, glibc 2.17+)",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 1
     },
@@ -1332,6 +1614,18 @@
     "metadata": {
       "description": "ARM64 Linux (ILP32 ABI)",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -1372,6 +1666,18 @@
     "metadata": {
       "description": "ARM64 Linux with musl 1.2.5",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -1473,6 +1779,18 @@
     "metadata": {
       "description": "ARM64 OpenHarmony",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -1523,7 +1841,19 @@
     "metadata": {
       "description": "ARM64 Linux with pauth enabled musl",
       "host_tools": false,
-      "std": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
+      "std": true,
       "tier": 3
     },
     "os": "linux",
@@ -1559,6 +1889,16 @@
     "metadata": {
       "description": "managarm/aarch64",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc"
+        ],
+        "supported": [
+          "core",
+          "alloc"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -1588,6 +1928,18 @@
     "metadata": {
       "description": "ARM64 NetBSD",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -1619,6 +1971,14 @@
     "metadata": {
       "description": "Bare ARM64, hardfloat",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 2
     },
@@ -1658,6 +2018,14 @@
     "metadata": {
       "description": "Bare ARM64, softfloat",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 2
     },
@@ -1692,6 +2060,18 @@
     "metadata": {
       "description": "ARM64 QNX SDP 7.0",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -1729,6 +2109,18 @@
     "metadata": {
       "description": "ARM64 QNX SDP 7.1 with io-pkt network stack",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -1766,6 +2158,18 @@
     "metadata": {
       "description": "ARM64 QNX SDP 7.1 with io-sock network stack",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -1801,6 +2205,18 @@
     "metadata": {
       "description": "AArch64 NuttX",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -1844,6 +2260,18 @@
     "metadata": {
       "description": "ARM64 OpenBSD",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -1875,6 +2303,18 @@
     "metadata": {
       "description": "ARM64 QNX SDP 8.0+",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -1897,7 +2337,7 @@
   },
   "aarch64-unknown-qtee": {
     "arch": "aarch64",
-    "crt-objects-fallback": "false",
+    "crt-objects-fallback": "true",
     "data-layout": "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32",
     "default-uwtable": true,
     "disable-redzone": true,
@@ -1915,18 +2355,88 @@
     "metadata": {
       "description": "Trusted Applications running on QTEE for ARM64",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [],
+        "supported": []
+      },
       "std": null,
       "tier": 3
     },
     "only-cdylib": true,
     "os": "qtee",
+    "override-export-symbols": [
+      "CElfFile_invoke",
+      "TA_APP_NAME",
+      "TA_CUSTOM_PROPERTIES_NUM",
+      "TA_MAX_STORAGE_FILES",
+      "TA_METADATA",
+      "__fini_array_end",
+      "__fini_array_start",
+      "__init_array_end",
+      "__init_array_start",
+      "__stack_chk_guard",
+      "__stack_guard_size",
+      "appCntxt",
+      "data_section_base",
+      "data_section_limit",
+      "ta_acceptBufSize",
+      "ta_cryptoSelfTest",
+      "ta_customProperties",
+      "ta_description",
+      "ta_filesNoPersist",
+      "ta_heapAddr",
+      "ta_heapLimit",
+      "ta_heapSize",
+      "ta_minExecTimeout",
+      "ta_minWaitTimeout",
+      "ta_multiSession",
+      "ta_stackAddr",
+      "ta_stackLimit",
+      "ta_stackSize",
+      "ta_version",
+      "text_section_base",
+      "text_section_limit",
+      "wrap_funcs_on_exit_ptr"
+    ],
     "position-independent-executables": true,
     "pre-link-args": {
       "gnu": [
-        "--fix-cortex-a53-843419"
+        "--fix-cortex-a53-843419",
+        "-lcmnlib",
+        "--export-dynamic",
+        "--allow-shlib-undefined"
       ],
       "gnu-lld": [
-        "--fix-cortex-a53-843419"
+        "--fix-cortex-a53-843419",
+        "-lcmnlib",
+        "--export-dynamic",
+        "--allow-shlib-undefined"
+      ]
+    },
+    "pre-link-objects-fallback": {
+      "dynamic-dylib": [
+        "applib.lib",
+        "common_applib.o"
+      ],
+      "dynamic-nopic-exe": [
+        "applib.lib",
+        "common_applib.o"
+      ],
+      "dynamic-pic-exe": [
+        "applib.lib",
+        "common_applib.o"
+      ],
+      "static-dylib": [
+        "applib.lib",
+        "common_applib.o"
+      ],
+      "static-nopic-exe": [
+        "applib.lib",
+        "common_applib.o"
+      ],
+      "static-pic-exe": [
+        "applib.lib",
+        "common_applib.o"
       ]
     },
     "relro-level": "full",
@@ -1967,6 +2477,10 @@
     "metadata": {
       "description": "ARM64 RedoxOS",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [],
+        "supported": []
+      },
       "std": null,
       "tier": 3
     },
@@ -1997,6 +2511,16 @@
     "metadata": {
       "description": "SerenityOS AArch64",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc"
+        ],
+        "supported": [
+          "core",
+          "alloc"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -2026,6 +2550,10 @@
     "metadata": {
       "description": "ARM64 TEEOS",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [],
+        "supported": []
+      },
       "std": null,
       "tier": 3
     },
@@ -2077,6 +2605,18 @@
     "metadata": {
       "description": "ARM64 Trusty",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -2113,6 +2653,10 @@
     "metadata": {
       "description": "ARM64 UEFI",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [],
+        "supported": []
+      },
       "std": null,
       "tier": 2
     },
@@ -2172,6 +2716,10 @@
     "metadata": {
       "description": null,
       "host_tools": false,
+      "standard_library_support": {
+        "default": [],
+        "supported": []
+      },
       "std": null,
       "tier": 3
     },
@@ -2222,6 +2770,18 @@
     "metadata": {
       "description": null,
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -2249,6 +2809,18 @@
     "metadata": {
       "description": "ARM64 Hermit (big-endian)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -2285,6 +2857,18 @@
     "metadata": {
       "description": "ARM64 Linux (big-endian)",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -2330,6 +2914,18 @@
     "metadata": {
       "description": "ARM64 Linux (big-endian, ILP32 ABI)",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -2370,6 +2966,18 @@
     "metadata": {
       "description": "ARM64 Linux (big-endian) with musl-libc 1.2.5",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -2470,6 +3078,18 @@
     "metadata": {
       "description": "ARM64 NetBSD (big-endian)",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -2502,6 +3122,14 @@
     "metadata": {
       "description": "Bare ARM64 (big-endian), softfloat",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -2533,6 +3161,14 @@
     "metadata": {
       "description": "Bare Armv8-R AArch64, hardfloat",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -2563,6 +3199,14 @@
     "metadata": {
       "description": "Bare Armv8-R AArch64, softfloat",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -2595,6 +3239,14 @@
     "metadata": {
       "description": "AMD GPU",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -2629,6 +3281,18 @@
     "metadata": {
       "description": "Armv6 Android",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -2673,6 +3337,18 @@
     "metadata": {
       "description": "Armv6 Linux (kernel 3.2, glibc 2.17)",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -2714,6 +3390,18 @@
     "metadata": {
       "description": "Armv6 Linux, hardfloat (kernel 3.2, glibc 2.17)",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -2755,6 +3443,18 @@
     "metadata": {
       "description": "Armv6 Linux with musl 1.2.5",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -2849,6 +3549,18 @@
     "metadata": {
       "description": "Armv6 Linux with musl 1.2.5, hardfloat",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -2955,6 +3667,18 @@
     "metadata": {
       "description": "ARM64 Apple watchOS with 32-bit pointers",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -3009,6 +3733,18 @@
     "metadata": {
       "description": "ARM64e Apple Darwin",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -3067,6 +3803,18 @@
     "metadata": {
       "description": "ARM64e Apple iOS",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -3123,6 +3871,18 @@
     "metadata": {
       "description": "ARM64e Apple tvOS",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -3182,6 +3942,18 @@
     "metadata": {
       "description": "Arm64EC Windows MSVC",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -3232,6 +4004,18 @@
     "metadata": {
       "description": "Arm BE8 the default Arm big-endian architecture since Armv6",
       "host_tools": null,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -3267,6 +4051,14 @@
     "metadata": {
       "description": "Bare Armv7-R, Big Endian",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -3292,6 +4084,14 @@
     "metadata": {
       "description": "Bare Armv7-R, Big Endian, hardfloat",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -3324,6 +4124,14 @@
     "metadata": {
       "description": "Bare Armv4T",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -3356,6 +4164,18 @@
     "metadata": {
       "description": "Armv4T Linux",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -3398,6 +4218,14 @@
     "metadata": {
       "description": "Bare Armv5TE",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -3430,6 +4258,18 @@
     "metadata": {
       "description": "Armv5TE Linux (kernel 4.4, glibc 2.23)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -3469,6 +4309,18 @@
     "metadata": {
       "description": "Armv5TE Linux with musl 1.2.5",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -3563,6 +4415,18 @@
     "metadata": {
       "description": "Armv5TE Linux with uClibc",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -3603,6 +4467,14 @@
     "metadata": {
       "description": "Bare ARMv6 soft-float",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -3633,6 +4505,14 @@
     "metadata": {
       "description": "Bare ARMv6 hard-float",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -3660,6 +4540,18 @@
     "metadata": {
       "description": "Armv6 FreeBSD",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -3689,6 +4581,18 @@
     "metadata": {
       "description": "Armv6 NetBSD w/hard-float",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -3720,6 +4624,10 @@
     "metadata": {
       "description": "Armv6K Nintendo 3DS, Horizon (Requires devkitARM toolchain)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [],
+        "supported": []
+      },
       "std": null,
       "tier": 3
     },
@@ -3765,6 +4673,18 @@
     "metadata": {
       "description": "Armv7-A Android",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -3818,6 +4738,18 @@
     "metadata": {
       "description": "Armv7-A Linux, hardfloat (kernel 3.2, glibc 2.17) for yocto",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -3856,6 +4788,18 @@
     "metadata": {
       "description": "Armv7 RTEMS (Requires RTEMS toolchain and kernel",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -3885,6 +4829,18 @@
     "metadata": {
       "description": "Armv7-A Cortex-A9 Sony PlayStation Vita (requires VITASDK toolchain)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -3926,6 +4882,18 @@
     "metadata": {
       "description": "Armv7-A FreeBSD",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -3962,6 +4930,18 @@
     "metadata": {
       "description": "Armv7-A Linux (kernel 4.15, glibc 2.27)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -4004,6 +4984,18 @@
     "metadata": {
       "description": "Armv7-A Linux, hardfloat (kernel 3.2, glibc 2.17)",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -4045,6 +5037,18 @@
     "metadata": {
       "description": "Armv7-A Linux with musl 1.2.5",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -4139,6 +5143,18 @@
     "metadata": {
       "description": "Armv7-A Linux with musl 1.2.5, hardfloat",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -4231,6 +5247,18 @@
     "metadata": {
       "description": "Armv7-A OpenHarmony",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -4268,6 +5296,18 @@
     "metadata": {
       "description": "Armv7-A Linux with uClibc, softfloat",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -4304,6 +5344,18 @@
     "metadata": {
       "description": "Armv7-A Linux with uClibc, hardfloat",
       "host_tools": null,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -4338,6 +5390,18 @@
     "metadata": {
       "description": "Armv7-A NetBSD w/hard-float",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -4367,6 +5431,18 @@
     "metadata": {
       "description": "Armv7-A Trusty",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -4400,6 +5476,10 @@
     "metadata": {
       "description": "Armv7-A for VxWorks",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [],
+        "supported": []
+      },
       "std": null,
       "tier": 3
     },
@@ -4429,6 +5509,18 @@
     "metadata": {
       "description": "Arm SOLID with TOPPERS/ASP3",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -4455,6 +5547,18 @@
     "metadata": {
       "description": "Arm SOLID with TOPPERS/ASP3, hardfloat",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -4481,6 +5585,14 @@
     "metadata": {
       "description": "Bare Armv7-A",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 2
     },
@@ -4506,6 +5618,14 @@
     "metadata": {
       "description": "Bare Armv7-A, hardfloat",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 2
     },
@@ -4530,6 +5650,18 @@
     "metadata": {
       "description": "ARMv7-A Cortex-A with NuttX",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -4558,6 +5690,18 @@
     "metadata": {
       "description": "ARMv7-A Cortex-A with NuttX (hard float)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -4602,6 +5746,18 @@
     "metadata": {
       "description": "Armv7-A Apple WatchOS",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -4636,6 +5792,14 @@
     "metadata": {
       "description": "Bare Armv7-R",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 2
     },
@@ -4661,6 +5825,14 @@
     "metadata": {
       "description": "Bare Armv7-R, hardfloat",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 2
     },
@@ -4702,6 +5874,18 @@
     "metadata": {
       "description": "ARMv7-A Apple-A6 Apple iOS",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -4735,6 +5919,14 @@
     "metadata": {
       "description": "Bare Armv8-R, hardfloat",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 2
     },
@@ -4765,6 +5957,16 @@
     "metadata": {
       "description": null,
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc"
+        ],
+        "supported": [
+          "core",
+          "alloc"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -4792,6 +5994,16 @@
     "metadata": {
       "description": "BPF (big endian)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc"
+        ],
+        "supported": [
+          "core",
+          "alloc"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -4836,6 +6048,16 @@
     "metadata": {
       "description": "BPF (little endian)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc"
+        ],
+        "supported": [
+          "core",
+          "alloc"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -4895,6 +6117,18 @@
     "metadata": {
       "description": "C-SKY abiv2 Linux (little endian)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -4945,6 +6179,18 @@
     "metadata": {
       "description": "C-SKY abiv2 Linux, hardfloat (little endian)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -4982,6 +6228,18 @@
     "metadata": {
       "description": "Hexagon Linux with musl 1.2.5",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -5071,6 +6329,14 @@
     "metadata": {
       "description": "Bare Hexagon (v60+, HVX)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -5096,6 +6362,16 @@
     "metadata": {
       "description": "Hexagon QuRT",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc"
+        ],
+        "supported": [
+          "core",
+          "alloc"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -5148,6 +6424,18 @@
     "metadata": {
       "description": "x86 Apple iOS Simulator",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -5189,6 +6477,18 @@
     "metadata": {
       "description": "32-bit Linux (kernel 3.2, glibc 2.17+)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -5240,6 +6540,18 @@
     "metadata": {
       "description": "32-bit Linux with musl 1.2.5",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -5342,6 +6654,18 @@
     "metadata": {
       "description": "32-bit x86, resricted to Pentium",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -5384,6 +6708,10 @@
     "metadata": {
       "description": null,
       "host_tools": null,
+      "standard_library_support": {
+        "default": [],
+        "supported": []
+      },
       "std": null,
       "tier": 3
     },
@@ -5441,6 +6769,18 @@
     "metadata": {
       "description": "x86 Apple macOS (10.12+, Sierra+)",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -5480,6 +6820,18 @@
     "metadata": {
       "description": "32-bit x86 Android",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -5527,6 +6879,18 @@
     "metadata": {
       "description": "32-bit Linux (kernel 3.2, glibc 2.17+) for yocto",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -5577,6 +6941,14 @@
     "metadata": {
       "description": "32-bit x86 QNX SDP 7.0",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -5702,6 +7074,18 @@
     "metadata": {
       "description": "32-bit MinGW (Windows 10+)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -5887,6 +7271,18 @@
     "metadata": {
       "description": "32-bit x86 MinGW (Windows 10+), LLVM ABI",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -5972,6 +7368,18 @@
     "metadata": {
       "description": "32-bit MSVC (Windows 10+)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 1
     },
@@ -6023,6 +7431,18 @@
     "metadata": {
       "description": "32-bit FreeBSD",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -6060,6 +7480,18 @@
     "metadata": {
       "description": "32-bit Haiku",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -6096,6 +7528,18 @@
     "metadata": {
       "description": "IA-32 (i686) HelenOS",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -6133,6 +7577,18 @@
     "metadata": {
       "description": "32-bit GNU/Hurd",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -6176,6 +7632,18 @@
     "metadata": {
       "description": "32-bit Linux (kernel 3.2, glibc 2.17+)",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 1
     },
@@ -6228,6 +7696,18 @@
     "metadata": {
       "description": "32-bit Linux with musl 1.2.5",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -6331,6 +7811,18 @@
     "metadata": {
       "description": "NetBSD/i386 with SSE2",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -6371,6 +7863,14 @@
     "metadata": {
       "description": "Freestanding/bare-metal x86 softfloat",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -6405,6 +7905,18 @@
     "metadata": {
       "description": "32-bit OpenBSD",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -6457,6 +7969,10 @@
     "metadata": {
       "description": "32-bit UEFI",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [],
+        "supported": []
+      },
       "std": null,
       "tier": 2
     },
@@ -6563,6 +8079,10 @@
     "metadata": {
       "description": null,
       "host_tools": false,
+      "standard_library_support": {
+        "default": [],
+        "supported": []
+      },
       "std": null,
       "tier": 3
     },
@@ -6654,6 +8174,10 @@
     "metadata": {
       "description": null,
       "host_tools": false,
+      "standard_library_support": {
+        "default": [],
+        "supported": []
+      },
       "std": null,
       "tier": 3
     },
@@ -6785,6 +8309,18 @@
     "metadata": {
       "description": "32-bit MinGW (Windows 7+)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -6874,6 +8410,18 @@
     "metadata": {
       "description": "32-bit MSVC (Windows 7+)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -6928,6 +8476,18 @@
     "metadata": {
       "description": null,
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -6964,6 +8524,14 @@
     "metadata": {
       "description": "Freestanding/bare-metal LoongArch32",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 2
     },
@@ -6986,6 +8554,14 @@
     "metadata": {
       "description": "Freestanding/bare-metal LoongArch32 softfloat",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 2
     },
@@ -7018,6 +8594,18 @@
     "metadata": {
       "description": "LoongArch64 Linux, LP64D ABI (kernel 5.19, glibc 2.36)",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -7072,6 +8660,18 @@
     "metadata": {
       "description": "LoongArch64 Linux (LP64D ABI) with musl 1.2.5",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -7181,6 +8781,18 @@
     "metadata": {
       "description": "LoongArch64 OpenHarmony",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -7229,6 +8841,14 @@
     "metadata": {
       "description": "Freestanding/bare-metal LoongArch64",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 2
     },
@@ -7252,6 +8872,14 @@
     "metadata": {
       "description": "Freestanding/bare-metal LoongArch64 softfloat",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 2
     },
@@ -7277,6 +8905,18 @@
     "metadata": {
       "description": "Motorola 680x0 Linux",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -7307,6 +8947,14 @@
     "metadata": {
       "description": "Motorola 680x0",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -7334,6 +8982,10 @@
     "metadata": {
       "description": "MIPS32r2 BE Baremetal Softfloat",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [],
+        "supported": []
+      },
       "std": null,
       "tier": 3
     },
@@ -7370,6 +9022,18 @@
     "metadata": {
       "description": "MIPS Linux (kernel 4.4, glibc 2.23)",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -7411,6 +9075,18 @@
     "metadata": {
       "description": "MIPS Linux with musl 1.2.5",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -7508,6 +9184,18 @@
     "metadata": {
       "description": "MIPS Linux with uClibc",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -7549,6 +9237,18 @@
     "metadata": {
       "description": "MIPS64 for OpenWrt Linux musl 1.2.5",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -7652,6 +9352,18 @@
     "metadata": {
       "description": "MIPS64 Linux, N64 ABI (kernel 4.4, glibc 2.23)",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -7694,6 +9406,18 @@
     "metadata": {
       "description": "MIPS64 Linux, N64 ABI, musl 1.2.5",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -7796,6 +9520,18 @@
     "metadata": {
       "description": "MIPS64 Linux, N64 ABI (kernel 4.4, glibc 2.23)",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -7837,6 +9573,18 @@
     "metadata": {
       "description": "MIPS64 Linux, N64 ABI, musl 1.2.5",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -7930,6 +9678,10 @@
     "metadata": {
       "description": "MIPS32r2 LE Baremetal Softfloat",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [],
+        "supported": []
+      },
       "std": null,
       "tier": 3
     },
@@ -7956,6 +9708,14 @@
     "metadata": {
       "description": "MIPS (LE) Sony PlatStation Portable (PSP)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -7992,6 +9752,14 @@
     "metadata": {
       "description": "MIPS (LE) Sony PlayStation 1 (PSX)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -8027,6 +9795,18 @@
     "metadata": {
       "description": "MIPS (little endian) Linux (kernel 4.4, glibc 2.23)",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -8067,6 +9847,18 @@
     "metadata": {
       "description": "MIPS (little endian) Linux with musl 1.2.5",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -8163,6 +9955,18 @@
     "metadata": {
       "description": "MIPS (LE) Linux with uClibc",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -8200,6 +10004,18 @@
     "metadata": {
       "description": "32-bit MIPS (LE), requires mips32 cpu support",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -8232,6 +10048,16 @@
     "metadata": {
       "description": "Bare MIPS (LE) softfloat",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc"
+        ],
+        "supported": [
+          "core",
+          "alloc"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -8265,6 +10091,18 @@
     "metadata": {
       "description": "32-bit MIPS Release 6 Big Endian",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -8310,6 +10148,18 @@
     "metadata": {
       "description": "32-bit MIPS Release 6 Little Endian",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -8355,6 +10205,18 @@
     "metadata": {
       "description": "64-bit MIPS Release 6 Big Endian",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -8401,6 +10263,18 @@
     "metadata": {
       "description": "64-bit MIPS Release 6 Little Endian",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -8438,6 +10312,16 @@
     "metadata": {
       "description": "16-bit MSP430 microcontrollers",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc"
+        ],
+        "supported": [
+          "core",
+          "alloc"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -8465,6 +10349,16 @@
     "metadata": {
       "description": "--emit=asm generates PTX code that runs on NVIDIA GPUs",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc"
+        ],
+        "supported": [
+          "core",
+          "alloc"
+        ]
+      },
       "std": false,
       "tier": 2
     },
@@ -8509,6 +10403,18 @@
     "metadata": {
       "description": "PowerPC FreeBSD",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -8548,6 +10454,18 @@
     "metadata": {
       "description": "PowerPC HelenOS",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -8582,6 +10500,18 @@
     "metadata": {
       "description": "PowerPC Linux (kernel 3.2, glibc 2.17)",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -8634,6 +10564,18 @@
     "metadata": {
       "description": "PowerPC SPE Linux",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -8681,6 +10623,18 @@
     "metadata": {
       "description": "PowerPC Linux with musl 1.2.5",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -8785,6 +10739,18 @@
     "metadata": {
       "description": "PowerPC SPE Linux with musl",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -8886,6 +10852,18 @@
     "metadata": {
       "description": "NetBSD 32-bit powerpc systems",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -8927,6 +10905,18 @@
     "metadata": {
       "description": null,
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -8963,6 +10953,18 @@
     "metadata": {
       "description": null,
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -9009,6 +11011,10 @@
     "metadata": {
       "description": null,
       "host_tools": false,
+      "standard_library_support": {
+        "default": [],
+        "supported": []
+      },
       "std": null,
       "tier": 3
     },
@@ -9059,6 +11065,10 @@
     "metadata": {
       "description": "64-bit AIX (7.2 and newer)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [],
+        "supported": []
+      },
       "std": null,
       "tier": 3
     },
@@ -9104,6 +11114,14 @@
     "metadata": {
       "description": "PowerPC64 (big endian) Sony PlayStation 3 (PS3)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -9177,6 +11195,18 @@
     "metadata": {
       "description": "PPC64 FreeBSD (ELFv2)",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -9224,6 +11254,18 @@
     "metadata": {
       "description": "PowerPC Linux (kernel 3.2, glibc 2.17)",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -9277,6 +11319,18 @@
     "metadata": {
       "description": "PPC64 Linux (ELFv2 ABI, kernel 3.2, glibc 2.17)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -9326,6 +11380,18 @@
     "metadata": {
       "description": "64-bit PowerPC Linux with musl 1.2.5",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -9430,6 +11496,18 @@
     "metadata": {
       "description": "OpenBSD/powerpc64",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -9477,6 +11555,18 @@
     "metadata": {
       "description": null,
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -9527,6 +11617,18 @@
     "metadata": {
       "description": "PPC64LE FreeBSD",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -9573,6 +11675,18 @@
     "metadata": {
       "description": "PPC64LE Linux (kernel 3.10, glibc 2.17)",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -9622,6 +11736,18 @@
     "metadata": {
       "description": "64-bit PowerPC Linux with musl 1.2.5, Little Endian",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -9729,6 +11855,18 @@
     "metadata": {
       "description": null,
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -9761,6 +11899,16 @@
     "metadata": {
       "description": "Bare RISC-V (RV32E ISA)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc"
+        ],
+        "supported": [
+          "core",
+          "alloc"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -9786,6 +11934,16 @@
     "metadata": {
       "description": "Bare RISC-V (RV32EM ISA)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc"
+        ],
+        "supported": [
+          "core",
+          "alloc"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -9811,6 +11969,16 @@
     "metadata": {
       "description": "Bare RISC-V (RV32EMC ISA)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc"
+        ],
+        "supported": [
+          "core",
+          "alloc"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -9842,6 +12010,18 @@
     "metadata": {
       "description": "RISC-V Linux (kernel 5.4, glibc 2.33)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -9875,6 +12055,18 @@
     "metadata": {
       "description": "RISC-V Linux (kernel 5.4, musl 1.2.5)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -9960,6 +12152,16 @@
     "metadata": {
       "description": "Bare RISC-V (RV32I ISA)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc"
+        ],
+        "supported": [
+          "core",
+          "alloc"
+        ]
+      },
       "std": false,
       "tier": 2
     },
@@ -9983,6 +12185,10 @@
     "metadata": {
       "description": "RISC Zero's zero-knowledge Virtual Machine (RV32IM ISA)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [],
+        "supported": []
+      },
       "std": null,
       "tier": 3
     },
@@ -10010,6 +12216,16 @@
     "metadata": {
       "description": null,
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc"
+        ],
+        "supported": [
+          "core",
+          "alloc"
+        ]
+      },
       "std": false,
       "tier": 2
     },
@@ -10033,6 +12249,16 @@
     "metadata": {
       "description": "Bare RISC-V (RV32IMA ISA)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc"
+        ],
+        "supported": [
+          "core",
+          "alloc"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -10057,6 +12283,18 @@
     "metadata": {
       "description": "RISC-V ESP-IDF",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -10085,6 +12323,16 @@
     "metadata": {
       "description": "Bare RISC-V (RV32IMAC ISA)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc"
+        ],
+        "supported": [
+          "core",
+          "alloc"
+        ]
+      },
       "std": false,
       "tier": 2
     },
@@ -10106,6 +12354,18 @@
     "metadata": {
       "description": null,
       "host_tools": null,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -10130,6 +12390,10 @@
     "metadata": {
       "description": "RISC-V Xous (RV32IMAC ISA)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [],
+        "supported": []
+      },
       "std": null,
       "tier": 3
     },
@@ -10154,6 +12418,18 @@
     "metadata": {
       "description": "RISC-V ESP-IDF",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -10182,6 +12458,16 @@
     "metadata": {
       "description": "Bare RISC-V (RV32IMAFC ISA)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc"
+        ],
+        "supported": [
+          "core",
+          "alloc"
+        ]
+      },
       "std": false,
       "tier": 2
     },
@@ -10205,6 +12491,18 @@
     "metadata": {
       "description": null,
       "host_tools": null,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -10233,6 +12531,18 @@
     "metadata": {
       "description": "RISC-V ESP-IDF",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -10262,6 +12572,16 @@
     "metadata": {
       "description": "Bare RISC-V (RV32IMC ISA)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc"
+        ],
+        "supported": [
+          "core",
+          "alloc"
+        ]
+      },
       "std": false,
       "tier": 2
     },
@@ -10283,6 +12603,18 @@
     "metadata": {
       "description": null,
       "host_tools": null,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -10310,6 +12642,16 @@
     "metadata": {
       "description": "Bare RISC-V (RV32IMFC ISA, hardware single-float, no atomics)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc"
+        ],
+        "supported": [
+          "core",
+          "alloc"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -10337,6 +12679,18 @@
     "metadata": {
       "description": "RISC-V 64-bit Android",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -10377,6 +12731,18 @@
     "metadata": {
       "description": "RISC-V Linux (kernel 4.20, glibc 2.29) for yocto",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -10412,6 +12778,18 @@
     "metadata": {
       "description": null,
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -10450,6 +12828,18 @@
     "metadata": {
       "description": "RISC-V Linux (kernel 6.8.0, glibc 2.39)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -10483,6 +12873,18 @@
     "metadata": {
       "description": "RISC-V FreeBSD",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -10515,6 +12917,18 @@
     "metadata": {
       "description": "RISC-V Fuchsia",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -10601,6 +13015,18 @@
     "metadata": {
       "description": "RISC-V Hermit",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -10635,6 +13061,18 @@
     "metadata": {
       "description": "RISC-V Linux (kernel 4.20, glibc 2.29)",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -10668,6 +13106,18 @@
     "metadata": {
       "description": "RISC-V Linux (kernel 4.20, musl 1.2.5)",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -10755,6 +13205,16 @@
     "metadata": {
       "description": "managarm/riscv64",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc"
+        ],
+        "supported": [
+          "core",
+          "alloc"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -10784,6 +13244,18 @@
     "metadata": {
       "description": "RISC-V NetBSD",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -10815,6 +13287,14 @@
     "metadata": {
       "description": "Bare RISC-V (RV64IMAFDC ISA)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 2
     },
@@ -10843,6 +13323,18 @@
     "metadata": {
       "description": null,
       "host_tools": null,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -10876,6 +13368,18 @@
     "metadata": {
       "description": "OpenBSD/riscv64",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -10916,6 +13420,18 @@
     "metadata": {
       "description": "Redox OS",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -10946,6 +13462,14 @@
     "metadata": {
       "description": "Bare RISC-V (RV64IM ISA)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -10970,6 +13494,14 @@
     "metadata": {
       "description": "Bare RISC-V (RV64IMAC ISA)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 2
     },
@@ -10998,6 +13530,18 @@
     "metadata": {
       "description": null,
       "host_tools": null,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -11033,6 +13577,18 @@
     "metadata": {
       "description": "S390x Linux (kernel 3.2, glibc 2.17)",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -11079,6 +13635,18 @@
     "metadata": {
       "description": "S390x Linux (kernel 3.2, musl 1.2.5)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -11178,6 +13746,14 @@
     "metadata": {
       "description": "S390x Linux",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 2
     },
@@ -11228,6 +13804,18 @@
     "metadata": {
       "description": "32-bit SPARC Linux",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -11261,6 +13849,14 @@
     "metadata": {
       "description": "Bare 32-bit SPARC V7+",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -11284,6 +13880,18 @@
     "metadata": {
       "description": "SPARC HelenOS",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -11326,6 +13934,18 @@
     "metadata": {
       "description": "SPARC Linux (kernel 4.4, glibc 2.23)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -11359,6 +13979,18 @@
     "metadata": {
       "description": "NetBSD/sparc64",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -11398,6 +14030,18 @@
     "metadata": {
       "description": "OpenBSD/sparc64",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -11436,6 +14080,18 @@
     "metadata": {
       "description": "SPARC Solaris 11.4",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -11476,6 +14132,14 @@
     "metadata": {
       "description": "Thumb-mode Bare ARMv4T",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -11507,6 +14171,14 @@
     "metadata": {
       "description": "Thumb-mode Bare ARMv5TE",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -11537,6 +14209,14 @@
     "metadata": {
       "description": "Thumb-mode Bare ARMv6 soft-float",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -11561,6 +14241,14 @@
     "metadata": {
       "description": "Bare ARMv6-M",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 2
     },
@@ -11585,6 +14273,18 @@
     "metadata": {
       "description": null,
       "host_tools": null,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -11614,6 +14314,14 @@
     "metadata": {
       "description": "Thumb-mode Bare Armv7-A",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 2
     },
@@ -11639,6 +14347,14 @@
     "metadata": {
       "description": "Thumb-mode Bare Armv7-A, hardfloat",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 2
     },
@@ -11663,6 +14379,18 @@
     "metadata": {
       "description": null,
       "host_tools": null,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -11691,6 +14419,18 @@
     "metadata": {
       "description": null,
       "host_tools": null,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -11732,6 +14472,10 @@
     "metadata": {
       "description": null,
       "host_tools": false,
+      "standard_library_support": {
+        "default": [],
+        "supported": []
+      },
       "std": null,
       "tier": 3
     },
@@ -11792,6 +14536,18 @@
     "metadata": {
       "description": null,
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -11846,6 +14602,18 @@
     "metadata": {
       "description": "ARMv7-A Cortex-A9 VEX V5 Brain",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -11879,6 +14647,14 @@
     "metadata": {
       "description": "Bare ARMv7E-M",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 2
     },
@@ -11903,6 +14679,14 @@
     "metadata": {
       "description": "Bare ARMv7E-M, hardfloat",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 2
     },
@@ -11926,6 +14710,18 @@
     "metadata": {
       "description": null,
       "host_tools": null,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -11954,6 +14750,18 @@
     "metadata": {
       "description": null,
       "host_tools": null,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -11981,6 +14789,14 @@
     "metadata": {
       "description": "Bare ARMv7-M",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 2
     },
@@ -12004,6 +14820,18 @@
     "metadata": {
       "description": null,
       "host_tools": null,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -12034,6 +14862,18 @@
     "metadata": {
       "description": "Thumb2-mode ARMv7-A Android with NEON",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -12085,6 +14925,18 @@
     "metadata": {
       "description": "Thumb2-mode ARMv7-A Linux with NEON (kernel 4.4, glibc 2.23)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -12121,6 +14973,18 @@
     "metadata": {
       "description": "Thumb2-mode ARMv7-A Linux with NEON, musl 1.2.5",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -12212,6 +15076,14 @@
     "metadata": {
       "description": "Thumb-mode Bare Armv7-R",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 2
     },
@@ -12237,6 +15109,14 @@
     "metadata": {
       "description": "Thumb-mode Bare Armv7-R, hardfloat",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 2
     },
@@ -12261,6 +15141,14 @@
     "metadata": {
       "description": "Bare ARMv8-M Baseline",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 2
     },
@@ -12285,6 +15173,18 @@
     "metadata": {
       "description": null,
       "host_tools": null,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -12312,6 +15212,14 @@
     "metadata": {
       "description": "Bare ARMv8-M Mainline",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 2
     },
@@ -12336,6 +15244,14 @@
     "metadata": {
       "description": "Bare ARMv8-M Mainline, hardfloat",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 2
     },
@@ -12359,6 +15275,18 @@
     "metadata": {
       "description": null,
       "host_tools": null,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -12387,6 +15315,18 @@
     "metadata": {
       "description": null,
       "host_tools": null,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -12415,6 +15355,14 @@
     "metadata": {
       "description": "Thumb-mode Bare Armv8-R, hardfloat",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 2
     },
@@ -12449,6 +15397,16 @@
     "metadata": {
       "description": "WebAssembly",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc"
+        ],
+        "supported": [
+          "core",
+          "alloc"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -12502,6 +15460,18 @@
     "metadata": {
       "description": "WebAssembly via Emscripten",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -12548,6 +15518,18 @@
     "metadata": {
       "description": "WebAssembly",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -12609,6 +15591,10 @@
     "metadata": {
       "description": "WebAssembly Linux Interface with musl-libc",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [],
+        "supported": []
+      },
       "std": null,
       "tier": 3
     },
@@ -12701,6 +15687,18 @@
     "metadata": {
       "description": "WebAssembly with WASI",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -12786,6 +15784,18 @@
     "metadata": {
       "description": null,
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -12877,6 +15887,18 @@
     "metadata": {
       "description": "WebAssembly",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -12959,6 +15981,18 @@
     "metadata": {
       "description": "WebAssembly",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -13040,6 +16074,14 @@
     "metadata": {
       "description": "WebAssembly",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 2
     },
@@ -13096,6 +16138,18 @@
     "metadata": {
       "description": "WebAssembly with Memory64 via Emscripten",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -13143,6 +16197,10 @@
     "metadata": {
       "description": "WebAssembly with Memory64",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [],
+        "supported": []
+      },
       "std": null,
       "tier": 3
     },
@@ -13209,6 +16267,18 @@
     "metadata": {
       "description": "x86_64 Apple macOS (10.12+, Sierra+)",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -13271,6 +16341,18 @@
     "metadata": {
       "description": "x86_64 Apple iOS Simulator",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -13328,6 +16410,18 @@
     "metadata": {
       "description": "x86_64 Apple Mac Catalyst",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -13386,6 +16480,18 @@
     "metadata": {
       "description": "x86_64 Apple tvOS Simulator",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -13439,6 +16545,18 @@
     "metadata": {
       "description": "x86_64 Apple watchOS Simulator",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -13476,6 +16594,18 @@
     "metadata": {
       "description": "Fortanix ABI for 64-bit Intel SGX",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -13580,6 +16710,18 @@
     "metadata": {
       "description": "64-bit x86 Android",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -13627,6 +16769,16 @@
     "metadata": {
       "description": "LynxOS-178",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc"
+        ],
+        "supported": [
+          "core",
+          "alloc"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -13682,6 +16834,18 @@
     "metadata": {
       "description": "64-bit Linux (kernel 3.2+, glibc 2.17+) for yocto",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -13781,6 +16945,18 @@
     "metadata": {
       "description": "64-bit x86 Cygwin",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -13834,6 +17010,18 @@
     "metadata": {
       "description": "x86 64-bit QNX SDP 7.1 with io-pkt network stack",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -13873,6 +17061,18 @@
     "metadata": {
       "description": "x86 64-bit QNX SDP 7.1 with io-sock network stack",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -13913,6 +17113,18 @@
     "metadata": {
       "description": "x86 64-bit QNX SDP 8.0+",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -13952,6 +17164,18 @@
     "metadata": {
       "description": "64-bit Solaris 11.4",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -14076,6 +17300,18 @@
     "metadata": {
       "description": "64-bit MinGW (Windows 10+)",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 1
     },
@@ -14197,6 +17433,18 @@
     "metadata": {
       "description": "64-bit x86 MinGW (Windows 10+), LLVM ABI",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -14283,6 +17531,18 @@
     "metadata": {
       "description": "64-bit MSVC (Windows 10+)",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 1
     },
@@ -14327,6 +17587,18 @@
     "metadata": {
       "description": "64-bit Unikraft with musl 1.2.5",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -14366,6 +17638,18 @@
     "metadata": {
       "description": "64-bit DragonFlyBSD",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -14406,6 +17690,18 @@
     "metadata": {
       "description": "64-bit FreeBSD",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -14452,6 +17748,18 @@
     "metadata": {
       "description": "64-bit x86 Fuchsia",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -14534,6 +17842,18 @@
     "metadata": {
       "description": "64-bit Haiku",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -14571,6 +17891,18 @@
     "metadata": {
       "description": "64-bit HelenOS",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -14606,6 +17938,18 @@
     "metadata": {
       "description": "x86_64 Hermit",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -14636,6 +17980,18 @@
     "metadata": {
       "description": "64-bit GNU/Hurd",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -14675,6 +18031,14 @@
     "metadata": {
       "description": "x86_64 Hyperlight guest",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -14717,6 +18081,18 @@
     "metadata": {
       "description": "illumos",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -14768,6 +18144,10 @@
     "metadata": {
       "description": null,
       "host_tools": false,
+      "standard_library_support": {
+        "default": [],
+        "supported": []
+      },
       "std": null,
       "tier": 3
     },
@@ -14871,6 +18251,18 @@
     "metadata": {
       "description": "64-bit Linux (kernel 3.2+, glibc 2.17+)",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 1
     },
@@ -14937,6 +18329,18 @@
     "metadata": {
       "description": "64-bit Linux (kernel 3.2+, glibc 2.17+) with ASAN enabled by default",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -14995,6 +18399,18 @@
     "metadata": {
       "description": "64-bit Linux (kernel 3.2+, glibc 2.17+) with MSAN enabled by default",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -15053,6 +18469,18 @@
     "metadata": {
       "description": "64-bit Linux (kernel 3.2+, glibc 2.17+) with TSAN enabled by default",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -15108,6 +18536,18 @@
     "metadata": {
       "description": "64-bit Linux (x32 ABI) (kernel 4.15, glibc 2.27)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -15154,6 +18594,18 @@
     "metadata": {
       "description": "64-bit Linux with musl 1.2.5",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -15265,6 +18717,16 @@
     "metadata": {
       "description": null,
       "host_tools": null,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc"
+        ],
+        "supported": [
+          "core",
+          "alloc"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -15302,6 +18764,18 @@
     "metadata": {
       "description": "x86_64 OpenHarmony",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -15355,6 +18829,16 @@
     "metadata": {
       "description": "managarm/amd64",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc"
+        ],
+        "supported": [
+          "core",
+          "alloc"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -15392,6 +18876,10 @@
     "metadata": {
       "description": "Motor OS",
       "host_tools": null,
+      "standard_library_support": {
+        "default": [],
+        "supported": []
+      },
       "std": null,
       "tier": 3
     },
@@ -15434,6 +18922,18 @@
     "metadata": {
       "description": "NetBSD/amd64",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -15483,6 +18983,14 @@
     "metadata": {
       "description": "Freestanding/bare-metal x86_64 softfloat",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core"
+        ],
+        "supported": [
+          "core"
+        ]
+      },
       "std": false,
       "tier": 2
     },
@@ -15517,6 +19025,18 @@
     "metadata": {
       "description": "64-bit OpenBSD",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -15567,6 +19087,18 @@
     "metadata": {
       "description": "Redox OS",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 2
     },
@@ -15606,6 +19138,16 @@
     "metadata": {
       "description": "SerenityOS x86_64",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc"
+        ],
+        "supported": [
+          "core",
+          "alloc"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -15642,6 +19184,18 @@
     "metadata": {
       "description": "x86_64 Trusty",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -15684,6 +19238,10 @@
     "metadata": {
       "description": "64-bit UEFI",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [],
+        "supported": []
+      },
       "std": null,
       "tier": 2
     },
@@ -15783,6 +19341,18 @@
     "metadata": {
       "description": null,
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -15877,6 +19447,18 @@
     "metadata": {
       "description": null,
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -16007,6 +19589,18 @@
     "metadata": {
       "description": "64-bit MinGW (Windows 7+)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -16099,6 +19693,18 @@
     "metadata": {
       "description": "64-bit MSVC (Windows 7+)",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -16150,6 +19756,18 @@
     "metadata": {
       "description": null,
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -16208,6 +19826,18 @@
     "metadata": {
       "description": "x86_64 Apple macOS with Intel Haswell+",
       "host_tools": true,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc",
+          "std"
+        ],
+        "supported": [
+          "core",
+          "alloc",
+          "std"
+        ]
+      },
       "std": true,
       "tier": 3
     },
@@ -16248,6 +19878,10 @@
     "metadata": {
       "description": null,
       "host_tools": null,
+      "standard_library_support": {
+        "default": [],
+        "supported": []
+      },
       "std": null,
       "tier": 3
     },
@@ -16273,6 +19907,16 @@
     "metadata": {
       "description": "Xtensa ESP32",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc"
+        ],
+        "supported": [
+          "core",
+          "alloc"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -16295,6 +19939,10 @@
     "metadata": {
       "description": null,
       "host_tools": null,
+      "standard_library_support": {
+        "default": [],
+        "supported": []
+      },
       "std": null,
       "tier": 3
     },
@@ -16322,6 +19970,16 @@
     "metadata": {
       "description": "Xtensa ESP32-S2",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc"
+        ],
+        "supported": [
+          "core",
+          "alloc"
+        ]
+      },
       "std": false,
       "tier": 3
     },
@@ -16344,6 +20002,10 @@
     "metadata": {
       "description": null,
       "host_tools": null,
+      "standard_library_support": {
+        "default": [],
+        "supported": []
+      },
       "std": null,
       "tier": 3
     },
@@ -16369,6 +20031,16 @@
     "metadata": {
       "description": "Xtensa ESP32-S3",
       "host_tools": false,
+      "standard_library_support": {
+        "default": [
+          "core",
+          "alloc"
+        ],
+        "supported": [
+          "core",
+          "alloc"
+        ]
+      },
       "std": false,
       "tier": 3
     },
