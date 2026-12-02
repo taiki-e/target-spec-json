@@ -4,42 +4,38 @@
 // It is not intended for manual editing.
 
 #![cfg_attr(rustfmt, rustfmt::skip)]
-test_helper::assert_value!(
+#[allow(unused_imports)]
+use test_helper::{
+    assert_value, marker::{NotRefUnwindSafe, NotSend, NotSync, NotUnpin, NotUnwindSafe},
+};
+assert_value!(
     crate ::error::Error : Send & Sync & Unpin & ! UnwindSafe & ! RefUnwindSafe
 );
-test_helper::assert_value!(
+assert_value!(
     crate ::target_spec::Arch : Send & Sync & Unpin & UnwindSafe & RefUnwindSafe
 );
-test_helper::assert_value!(
+assert_value!(
     crate ::target_spec::Os : Send & Sync & Unpin & UnwindSafe & RefUnwindSafe
 );
-test_helper::assert_value!(
+assert_value!(
     crate ::target_spec::Env : Send & Sync & Unpin & UnwindSafe & RefUnwindSafe
 );
-test_helper::assert_value!(
+assert_value!(
     crate ::target_spec::TargetFamily : Send & Sync & Unpin & UnwindSafe & RefUnwindSafe
 );
-test_helper::assert_value!(
+assert_value!(
     crate ::target_spec::Sanitizer : Send & Sync & Unpin & UnwindSafe & RefUnwindSafe
 );
-test_helper::assert_value!(
+assert_value!(
     crate ::target_spec::BinaryFormat : Send & Sync & Unpin & UnwindSafe & RefUnwindSafe
 );
-test_helper::assert_value!(
+assert_value!(
     crate ::target_spec::TargetEndian : Send & Sync & Unpin & UnwindSafe & RefUnwindSafe
 );
-test_helper::assert_value!(
+assert_value!(
     crate ::target_spec::PanicStrategy : Send & Sync & Unpin & UnwindSafe & RefUnwindSafe
 );
-test_helper::assert_value!(
-    crate ::AllTargetSpecs : Send & Sync & Unpin & UnwindSafe & RefUnwindSafe
-);
-test_helper::assert_value!(
-    crate ::TargetSpec : Send & Sync & Unpin & UnwindSafe & RefUnwindSafe
-);
-test_helper::assert_value!(
-    crate ::Metadata : Send & Sync & Unpin & UnwindSafe & RefUnwindSafe
-);
-test_helper::assert_value!(
-    crate ::StackProbes : Send & Sync & Unpin & UnwindSafe & RefUnwindSafe
-);
+assert_value!(crate ::AllTargetSpecs : Send & Sync & Unpin & UnwindSafe & RefUnwindSafe);
+assert_value!(crate ::TargetSpec : Send & Sync & Unpin & UnwindSafe & RefUnwindSafe);
+assert_value!(crate ::Metadata : Send & Sync & Unpin & UnwindSafe & RefUnwindSafe);
+assert_value!(crate ::StackProbes : Send & Sync & Unpin & UnwindSafe & RefUnwindSafe);
